@@ -1,0 +1,78 @@
+
+body {
+    background-color: #fff8fc;
+    color: #242124;
+}
+
+.navbar {
+    background-color: #171217;
+}
+
+.navbar-brand,
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: #ff4fa3 !important;
+}
+
+.logo {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.banner {
+    background: linear-gradient(135deg, #211321, #8c1457);
+    color: white;
+    padding: 65px 25px;
+    border-radius: 15px;
+}
+
+.banner h1 {
+    color: #ff58a8;
+    font-weight: bold;
+}
+
+.titulo {
+    color: #d92880;
+    font-weight: bold;
+}
+
+.btn-pink {
+    background-color: #ed2785;
+    color: white;
+    border: none;
+}
+
+.btn-pink:hover {
+    background-color: #bd1766;
+    color: white;
+}
+
+.card {
+    border: 1px solid #f2c6dc;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card img {
+    height: 230px;
+    object-fit: contain;
+    padding: 12px;
+}
+
+.preco {
+    color: #d92880;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #171217;
+    color: white;
+    padding: 25px;
+    margin-top: 50px;
+    text-align: center;
+}
